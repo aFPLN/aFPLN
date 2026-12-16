@@ -1,18 +1,22 @@
 {
   "v": 1,
-  "rev": "clear-banner-20261118-015042",
+  "rev": "banner-20261216-213122",
   "kill": {
     "state": "none",
     "id": "R-20261102-043736",
     "msg": ""
   },
   "off": [],
-  "banner": null,
-  "updated": "2026-11-18T01:50:42+00:00",
+  "banner": {
+    "id": "B-20261216-213122",
+    "text": "Update Chrome today: there's a security bug attackers are using right now. Restart the browser after updating.",
+    "level": "warn"
+  },
+  "updated": "2026-12-16T21:31:22+00:00",
   "by": "autosecure",
   "autosecure": {
     "device": true
   },
   "at_off": 1794275967731,
-  "at_banner": 1794966642032
+  "at_banner": 1797456682911
 }
